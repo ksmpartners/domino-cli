@@ -16,7 +16,8 @@ import picocli.CommandLine.ParentCommand;
                         ProjectUnmountGit.class,
                         ProjectUpdateGit.class,
                         ProjectSetEnv.class,
-                        ProjectGetEnv.class
+                        ProjectGetEnv.class,
+                        ProjectUploadFile.class
             })
 public class Project extends AbstractParentCommand {
     @ParentCommand
